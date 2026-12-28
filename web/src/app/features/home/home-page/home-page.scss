@@ -34,6 +34,7 @@ h1 {
   padding: 32px 16px;
   color: var(--md-sys-color-on-primary);
   background-color: var(--md-sys-color-primary);
+  margin-bottom: 52px;
 }
 
 .skills-heading {
@@ -41,4 +42,13 @@ h1 {
   margin-bottom: 32px;
   font-weight: bold;
   text-align: center;
+}
+
+/* projects
+----------------------------------------------------------------------------------------------- */
+
+.projects-heading {
+  font-size: 2.2rem;
+  text-align: center;
+  font-weight: bold;
 }
