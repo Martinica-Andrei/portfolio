@@ -1,5 +1,11 @@
 /* You can add global styles to this file, and also import other style files */
 
+@use "dark.scss";
+@use "light.scss";
+
+/* css reset
+-------------------------------------------------------------------------------------------- */
+
 html,
 body,
 div,
@@ -123,4 +129,11 @@ q:after {
 table {
   border-collapse: collapse;
   border-spacing: 0;
+}
+
+/* global
+-------------------------------------------------------------------------------------------- */
+
+body{
+  background-color: var(--md-sys-color-background);
 }
