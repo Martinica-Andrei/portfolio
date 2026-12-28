@@ -25,6 +25,7 @@ describe('Skills', () => {
   });
 
   it('should display skills if fetch is successful', async () => {
+    TestBed.tick();
     const req = httpTesting.expectOne(SkillsService.skillsUrl);
     const data = [
       {
@@ -44,5 +45,27 @@ describe('Skills', () => {
     const skillsEl = fixture.nativeElement.querySelector("#skills");
     expect(skillsEl).toBeTruthy();
     expect(skillsEl.querySelectorAll("li").length).toBeGreaterThan(2);
+  });
+
+  it('should display loading', () => {
+    TestBed.tick();
+    const req = httpTesting.expectOne(SkillsService.skillsUrl);
+
+    fixture.detectChanges();
+
+    expect(fixture.nativeElement.querySelector("#load-message")).toBeTruthy();
+
+    req.flush([]);
+  });
+
+  it('should display error', async () => {
+    TestBed.tick();
+    const req = httpTesting.expectOne(SkillsService.skillsUrl);
+
+    req.flush(null, {status: 404, statusText: "not found"});
+
+    await fixture.whenStable();
+
+    expect(fixture.nativeElement.querySelector("#error-message")).toBeTruthy();
   });
 });
