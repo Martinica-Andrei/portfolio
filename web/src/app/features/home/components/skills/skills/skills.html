@@ -1,17 +1,20 @@
 @if (_skills.hasValue()) {
-  <ul id="skills">
-    @let value = _skills.value();
+  @let value = _skills.value();
+  <div class="skills" id="skills">
     @for (skill of value; track skill.category) {
-      <li>{{ skill.category }}</li>
-      <ol>
-        @for (item of skill.values; track $index) {
-          <li>{{ item }}</li>
-        }
-      </ol>
+      @let categoryId = 'category-' + skill.category;
+      <section class="skill-section" [aria-labelledby]="categoryId">
+        <h3 class="skill-category" [id]="categoryId">{{ skill.category }}</h3>
+        <ul class="skill-values">
+          @for (item of skill.values; track $index) {
+            <li class="skill-value">{{ item }}</li>
+          }
+        </ul>
+      </section>
     }
-  </ul>
+  </div>
 } @else if (_skills.isLoading()) {
   <p id="load-message">Loading skills...</p>
 } @else if (_skills.error()) {
-  <p id="error-message">Error loading skills.</p>
+  <p class="error" id="error-message">Error loading skills.</p>
 }

@@ -1,0 +1,24 @@
+.skills {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.skill-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.skill-category {
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.skill-values {
+  padding-left: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  list-style-type: disc;
+}
