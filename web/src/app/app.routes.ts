@@ -5,6 +5,5 @@ import { NotFoundPage } from './features/not-found/not-found-page/not-found-page
 export const routes: Routes = [
   { path: "", redirectTo: "home", pathMatch: "full" },
   { path: "home", component: HomePage, title: "Andrei-Marian Mărtinică | Software Developer" },
-  { path: "not-found", component: NotFoundPage, title: 'Not Found' },
-  { path: "**", redirectTo: "not-found" }
+  { path: "**", component: NotFoundPage, title: "Not Found" }
 ];
