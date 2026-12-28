@@ -1,5 +1,5 @@
 import { Component, inject } from '@angular/core';
-import { SkillsService } from '../services/skills-service';
+import { SkillsService } from './skills-service';
 
 @Component({
   imports: [],

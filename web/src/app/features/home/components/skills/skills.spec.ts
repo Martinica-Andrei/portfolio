@@ -1,7 +1,7 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 import { Skills } from './skills';
 import { HttpTestingController, provideHttpClientTesting } from "@angular/common/http/testing";
-import { SkillsService } from '../services/skills-service';
+import { SkillsService } from './skills-service';
 import { provideHttpClient } from '@angular/common/http';
 
 describe('Skills', () => {

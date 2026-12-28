@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { Skills } from '../components/skills/skills/skills';
+import { Skills } from '../components/skills/skills';
 
 @Component({
   imports: [Skills],
