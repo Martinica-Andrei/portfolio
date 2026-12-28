@@ -1,0 +1,17 @@
+@if (_skills.hasValue()) {
+  <ul id="skills">
+    @let value = _skills.value();
+    @for (skill of value; track skill.category) {
+      <li>{{ skill.category }}</li>
+      <ol>
+        @for (item of skill.values; track $index) {
+          <li>{{ item }}</li>
+        }
+      </ol>
+    }
+  </ul>
+} @else if (_skills.isLoading()) {
+  <p id="load-message">Loading skills...</p>
+} @else if (_skills.error()) {
+  <p id="error-message">Error loading skills.</p>
+}
