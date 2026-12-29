@@ -12,6 +12,6 @@ export class App {
   private readonly _themeService = inject(ThemeService);
 
   constructor(){
-    this._themeService.setTheme(Theme.light);
+    this._themeService.setTheme(Theme.Light);
   }
 }
