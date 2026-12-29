@@ -20,20 +20,20 @@ describe('ThemeService', () => {
   describe('setTheme', () => {
 
     it('should add light class to body', () => {
-      service.setTheme(Theme.light);
+      service.setTheme(Theme.Light);
 
       expect(document.body.classList.contains('light')).toBeTruthy();
     });
 
     it('should add dark class to body', () => {
-      service.setTheme(Theme.dark);
+      service.setTheme(Theme.Dark);
 
       expect(document.body.classList.contains('dark')).toBeTruthy();
     });
 
     it('should remove the previous theme class', () => {
-      service.setTheme(Theme.dark);
-      service.setTheme(Theme.light);
+      service.setTheme(Theme.Dark);
+      service.setTheme(Theme.Light);
 
       expect(document.body.classList.contains('light')).toBeTruthy();
       expect(document.body.classList.contains('dark')).toBeFalsy();
@@ -42,7 +42,7 @@ describe('ThemeService', () => {
     it('should not remove other classes', () =>{
       const otherClass = 'other-class'
       document.body.classList.add(otherClass);
-      service.setTheme(Theme.dark);
+      service.setTheme(Theme.Dark);
 
       expect(document.body.classList.contains(otherClass)).toBeTruthy();
       expect(document.body.classList.length).equals(2);
