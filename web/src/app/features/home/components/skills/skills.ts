@@ -1,5 +1,5 @@
-import { Component, inject } from '@angular/core';
-import { SkillsService } from './skills-service';
+import { Component } from '@angular/core';
+import { skills } from './skillsData';
 
 @Component({
   imports: [],
@@ -8,6 +8,5 @@ import { SkillsService } from './skills-service';
   templateUrl: './skills.html',
 })
 export class Skills {
-  private readonly _skillsService = inject(SkillsService);
-  private readonly _skills = this._skillsService.getSkills();
+  private readonly _skills = skills;
 }
