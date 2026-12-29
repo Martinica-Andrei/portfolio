@@ -1,0 +1,44 @@
+
+.container {
+  padding: 32px 16px;
+  color: var(--md-sys-color-on-primary);
+  background-color: var(--md-sys-color-primary);
+}
+
+.title {
+  font-size: 1.7rem;
+  margin-bottom: 32px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.skills {
+  display: flex;
+  gap:32px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.skill-section{
+  flex: 0 1 200px;
+  padding:16px;
+  border-radius: 16px;
+  background-color: var(--md-sys-color-primary-container);
+  color: var(--md-sys-color-on-primary-container);
+  box-shadow: 1px 1px 1px var(--md-sys-color-shadow);
+}
+
+.skill-category {
+  font-size: 1.35rem;
+  font-weight: bold;
+  margin-bottom: 16px;
+}
+
+.skill-values {
+  padding-left: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  list-style-type: disc;
+  font-size: 1rem;
+}

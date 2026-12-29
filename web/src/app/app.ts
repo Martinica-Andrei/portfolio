@@ -1,5 +1,6 @@
-import { Component, signal } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { Theme, ThemeService } from './shared/services/theme-service';
 
 @Component({
   imports: [RouterOutlet],
@@ -8,5 +9,9 @@ import { RouterOutlet } from '@angular/router';
   templateUrl: './app.html',
 })
 export class App {
-  protected readonly title = signal('web');
+  private readonly _themeService = inject(ThemeService);
+
+  constructor(){
+    this._themeService.setTheme(Theme.Light);
+  }
 }

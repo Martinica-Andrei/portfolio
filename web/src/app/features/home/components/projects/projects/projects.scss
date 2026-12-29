@@ -1,0 +1,25 @@
+.container {
+  background-color: var(--md-sys-color-secondary);
+  color: var(--md-sys-color-on-secondary);
+  overflow: auto;
+}
+
+.title {
+  font-size: 2.2rem;
+  text-align: center;
+  font-weight: bold;
+  margin: 48px 0;
+
+}
+
+.projects{
+  display:flex;
+  flex-wrap:wrap;
+  gap:16px;
+  justify-content: center;
+  padding:8px 0;
+}
+
+.project{
+  flex: 0 0 220px;
+}

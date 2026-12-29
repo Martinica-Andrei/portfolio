@@ -1,0 +1,35 @@
+header {
+  text-align: center;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 32px;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.profile-image {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  object-position: center 20%;
+  border-radius: 50%;
+}
+
+.role {
+  font-size: 1.2rem;
+  font-weight: 400;
+}
+
+.description {
+  text-align: center;
+  margin-top: 32px;
+  margin-bottom: 48px;
+  line-height: 1.5;
+}
