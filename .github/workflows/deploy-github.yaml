@@ -36,4 +36,4 @@ jobs:
       - name: Prepare and deploy
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: npm run ng -- deploy --base-href=//portfolio/ --name="Andrei" --email="ni3r4ut0m4t4@gmail.com"
+        run: npm run ng -- deploy --base-href=/portfolio/ --name="Andrei" --email="ni3r4ut0m4t4@gmail.com"
