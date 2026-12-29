@@ -1,10 +1,10 @@
-import { TechnologyType } from "./technologyType";
+import { ProjectTechnologyType } from "./projectTechnologyType";
 
 export interface Project{
   name: string;
   githubUrl: string;
   livePageUrl: string;
-  technologies: TechnologyType[];
+  technologies: ProjectTechnologyType[];
   difficulty: number;
   finishDate: Date;
 }
