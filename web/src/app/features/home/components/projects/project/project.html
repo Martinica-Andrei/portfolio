@@ -1,15 +1,22 @@
-@let headerId = 'title-' + project().name.split(/\s+/).join("-");
+@let headerId = 'title-' + project().name.split(/\s+/).join('-');
 <section class="project" [aria-labelledby]="headerId">
-  <a [href]="project().livePageUrl" aria-label="Live Page">  <img class="project-image" [src]="project().imageSrc" alt="" /></a>
-  <h3 class="title" [id]="headerId">{{ project().name | titlecase}}</h3>
-  <a class="github-link" [href]="project().githubUrl">
-    <svg aria-label="GitHub">
-      <use href="images/icons/GitHub_Lockup_White.svg#logo"></use>
-    </svg>
-  </a>
-  <ul>
-    @for (technology of project().technologies; track $index) {
-      <li>{{ technology }}</li>
-    }
-  </ul>
+  <a [href]="project().livePageUrl" aria-label="Live Page">
+    <img class="project-image" [src]="project().imageSrc" alt=""
+  /></a>
+  <div class="bottom-content">
+    <h3 class="title" [id]="headerId">{{ project().name | titlecase }}</h3>
+    <a class="github-link" [href]="project().githubUrl">
+      <svg aria-label="GitHub">
+        <use href="images/icons/GitHub_Lockup_White.svg#logo"></use>
+      </svg>
+    </a>
+    <details>
+      <summary>Technologies</summary>
+      <ul class="technologies">
+        @for (technology of project().technologies; track $index) {
+          <li>{{ technology }}</li>
+        }
+      </ul>
+    </details>
+  </div>
 </section>
