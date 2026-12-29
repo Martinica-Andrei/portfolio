@@ -1,17 +1,19 @@
 <section class="container" aria-labelledby="skills-heading">
   <h2 class="title" id="skills-heading">Technical Skills</h2>
 
-  <div class="skills" id="skills">
+  <ul class="skills" id="skills">
     @for (skill of _skills; track skill.category) {
       @let categoryId = 'category-' + skill.category;
-      <section class="skill-section" [aria-labelledby]="categoryId">
-        <h3 class="skill-category" [id]="categoryId">{{ skill.category }}</h3>
-        <ul class="skill-values">
-          @for (item of skill.values; track $index) {
-            <li class="skill-value">{{ item }}</li>
-          }
-        </ul>
-      </section>
+      <li class="skill-section">
+        <article [aria-labelledby]="categoryId">
+          <h3 class="skill-category" [id]="categoryId">{{ skill.category }}</h3>
+          <ul class="skill-values">
+            @for (item of skill.values; track $index) {
+              <li class="skill-value">{{ item }}</li>
+            }
+          </ul>
+        </article>
+      </li>
     }
-  </div>
+  </ul>
 </section>
