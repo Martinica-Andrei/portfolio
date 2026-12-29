@@ -6,10 +6,16 @@
 
 .skill-section{
   flex: 1 0 200px;
+  max-width: 300px;
+  padding:16px;
+  border-radius: 16px;
+  background-color: var(--md-sys-color-primary-container);
+  color: var(--md-sys-color-on-primary-container);
+  box-shadow: 1px 1px 1px var(--md-sys-color-shadow);
 }
 
 .skill-category {
-  font-size: 1.25rem;
+  font-size: 1.35rem;
   font-weight: bold;
   margin-bottom: 16px;
 }
@@ -20,4 +26,5 @@
   flex-direction: column;
   gap: 12px;
   list-style-type: disc;
+  font-size: 1rem;
 }
