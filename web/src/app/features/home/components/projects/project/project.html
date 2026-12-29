@@ -1,5 +1,5 @@
 @let headerId = 'title-' + project().name.split(/\s+/).join('-');
-<section class="project" [aria-labelledby]="headerId">
+<article class="project" [aria-labelledby]="headerId">
   <a [href]="project().livePageUrl" aria-label="Live Page">
     <img class="project-image" [src]="project().imageSrc" alt=""
   /></a>
@@ -18,4 +18,4 @@
       }
     </ul>
   </div>
-</section>
+</article>
