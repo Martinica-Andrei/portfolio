@@ -1,3 +1,5 @@
+@use '../../../../styles/links';
+
 .content {
   display: flex;
   flex-direction: column;
@@ -10,6 +12,10 @@ h1 {
   font-size: 3rem;
 }
 
-a{
+a {
   font-size: 1.5rem;
+}
+
+.link {
+  @include links.link-states(var(--md-sys-color-on-background), var(--md-sys-color-background));
 }
