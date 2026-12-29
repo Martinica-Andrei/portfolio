@@ -1,0 +1,12 @@
+@let headerId = 'title-' + project().name.split(/\s+/).join("-");
+<section [aria-labelledby]="headerId">
+  <img [src]="project().imageSrc" alt="" width="200" height="200" />
+  <h3 [id]="headerId">{{ project().name | titlecase}}</h3>
+  <a [href]="project().githubUrl">GitHub</a>
+  <a [href]="project().livePageUrl">Live Page</a>
+  <ul>
+    @for (technology of project().technologies; track $index) {
+      <li>{{ technology }}</li>
+    }
+  </ul>
+</section>
