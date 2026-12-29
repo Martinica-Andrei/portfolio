@@ -1,10 +1,6 @@
 import { httpResource } from '@angular/common/http';
 import { Service } from '@angular/core';
-
-export interface Skill {
-  category: string;
-  values: string[];
-}
+import { Skill } from './skill.model';
 
 @Service()
 export class SkillsService {
