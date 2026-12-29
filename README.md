@@ -14,7 +14,9 @@ This project serves as my online portfolio, providing an overview of my work, te
 - Contact information
 - Responsive design
 
-## [Live Page](https://martinica-andrei.github.io/portfolio/)
+## Links
+
+ - [Live Site URL]((https://martinica-andrei.github.io/portfolio/))
 
 ## Getting Started
 
