@@ -2,16 +2,30 @@ header {
   text-align: center;
 }
 
-.role {
-  font-size: 1.2rem;
-  font-weight: 400;
-}
-
 h1 {
   font-size: 2rem;
   margin-top: 32px;
   margin-bottom: 8px;
   font-weight: bold;
+  display:flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap:8px;
+}
+
+.profile-image{
+  width:80px;
+  height: 80px;
+  object-fit: cover;
+  object-position: center 20%;
+  border-radius: 50%;
+
+}
+
+.role {
+  font-size: 1.2rem;
+  font-weight: 400;
 }
 
 .description {
