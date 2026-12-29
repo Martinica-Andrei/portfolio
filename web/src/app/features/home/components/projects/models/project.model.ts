@@ -7,4 +7,5 @@ export interface Project{
   technologies: ProjectTechnologyType[];
   difficulty: number;
   finishDate: Date;
+  imageSrc: string;
 }
