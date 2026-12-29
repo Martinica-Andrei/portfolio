@@ -1,7 +1,11 @@
 .skills {
   display: flex;
-  flex-direction: column;
-  gap: 24px;
+  gap:48px;
+  flex-wrap: wrap;
+}
+
+.skill-section{
+  flex: 1 0 200px;
 }
 
 .skill-category {
