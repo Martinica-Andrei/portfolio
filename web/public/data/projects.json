@@ -12,7 +12,7 @@
     "githubUrl": "https://github.com/Martinica-Andrei/expenses-chart-component",
     "livePageUrl" : "https://martinica-andrei.github.io/expenses-chart-component/",
     "technologies" : ["html", "javascript", "css"],
-    "difficulty" : 1.3,
+    "difficulty" : 1.5,
     "finishDate" : "2026-07-21"
   },
   {
@@ -24,59 +24,59 @@
     "finishDate" : "2026-07-29"
   },
   {
-    "name": "",
-    "githubUrl": "",
-    "livePageUrl" : "",
-    "technologies" : [],
-    "difficulty" : 0,
-    "finishDate" : ""
+    "name": "testimonials grid section",
+    "githubUrl": "https://github.com/Martinica-Andrei/testimonials-grid-section",
+    "livePageUrl" : "https://martinica-andrei.github.io/testimonials-grid-section/",
+    "technologies" : ["html", "css"],
+    "difficulty" : 1,
+    "finishDate" : "2026-08-16"
   },
   {
-    "name": "",
-    "githubUrl": "",
-    "livePageUrl" : "",
-    "technologies" : [],
-    "difficulty" : 0,
-    "finishDate" : ""
+    "name": "chat app css illustration",
+    "githubUrl": "https://github.com/Martinica-Andrei/chat-app-CSS-illustration",
+    "livePageUrl" : "https://martinica-andrei.github.io/chat-app-CSS-illustration/",
+    "technologies" : ["html", "css"],
+    "difficulty" : 1.2,
+    "finishDate" : "2026-08-15"
   },
   {
-    "name": "",
-    "githubUrl": "",
-    "livePageUrl" : "",
-    "technologies" : [],
-    "difficulty" : 0,
-    "finishDate" : ""
+    "name": "hotel booking html and css",
+    "githubUrl": "https://github.com/Martinica-Andrei/hotel-booking-html-and-css",
+    "livePageUrl" : "https://martinica-andrei.github.io/hotel-booking-html-and-css/",
+    "technologies" : ["html", "css"],
+    "difficulty" : 1.1,
+    "finishDate" : "2026-08-15"
   },
   {
-    "name": "",
-    "githubUrl": "",
-    "livePageUrl" : "",
-    "technologies" : [],
-    "difficulty" : 0,
-    "finishDate" : ""
+    "name": "clipboard landing page",
+    "githubUrl": "https://github.com/Martinica-Andrei/clipboard-landing-page-html-css",
+    "livePageUrl" : "https://martinica-andrei.github.io/clipboard-landing-page-html-css/",
+    "technologies" : ["html", "css"],
+    "difficulty" : 1.1,
+    "finishDate" : "2026-18-14"
   },
   {
-    "name": "",
-    "githubUrl": "",
-    "livePageUrl" : "",
-    "technologies" : [],
-    "difficulty" : 0,
-    "finishDate" : ""
+    "name": "fylo data storage component html css",
+    "githubUrl": "https://github.com/Martinica-Andrei/fylo-data-storage-component-html-css",
+    "livePageUrl" : "https://martinica-andrei.github.io/fylo-data-storage-component-html-css/",
+    "technologies" : ["html", "css"],
+    "difficulty" : 1,
+    "finishDate" : "2026-08-13"
   },
   {
-    "name": "",
-    "githubUrl": "",
-    "livePageUrl" : "",
-    "technologies" : [],
-    "difficulty" : 0,
-    "finishDate" : ""
+    "name": "bento grid html css",
+    "githubUrl": "https://github.com/Martinica-Andrei/bento-grid-html-css",
+    "livePageUrl" : "https://martinica-andrei.github.io/bento-grid-html-css/",
+    "technologies" : ["html", "css"],
+    "difficulty" : 1,
+    "finishDate" : "2026-08-13"
   },
   {
-    "name": "",
-    "githubUrl": "",
-    "livePageUrl" : "",
-    "technologies" : [],
-    "difficulty" : 0,
-    "finishDate" : ""
+    "name": "simple grid landing page",
+    "githubUrl": "https://github.com/Martinica-Andrei/simple-grid-landing-page",
+    "livePageUrl" : "https://martinica-andrei.github.io/simple-grid-landing-page/",
+    "technologies" : ["html", "css"],
+    "difficulty" : 1.1,
+    "finishDate" : "2026-08-12"
   },
 ]
