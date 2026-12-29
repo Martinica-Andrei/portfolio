@@ -18,11 +18,12 @@
 
 .bottom-content{
   padding:16px 8px;
-  height: 150px;
+  height: 130px;
   display:flex;
   flex-direction: column;
   justify-content: space-between;
-  overflow: auto;
+  gap:16px;
+  overflow:auto;
 }
 
 .title {
