@@ -1,3 +1,5 @@
-@for(project of _projects; track $index){
-  <app-project [project]="project"></app-project>
-}
+<div class="container">
+  @for (project of _projects; track $index) {
+    <app-project class="project" [project]="project"></app-project>
+  }
+</div>
