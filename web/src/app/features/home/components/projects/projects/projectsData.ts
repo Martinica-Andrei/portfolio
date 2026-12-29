@@ -1,5 +1,5 @@
 import { Project } from "../models/project.model";
-import { ProjectTechnologyType } from "../models/technologyType";
+import { ProjectTechnologyType } from "../models/projectTechnologyType";
 
 export const projects: Project[] = [
   {
