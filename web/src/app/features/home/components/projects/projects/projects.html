@@ -1,8 +1,10 @@
 <section class="container" aria-labelledby="projects-heading">
   <h2 class="title" id="projects-heading">Projects</h2>
-  <div class="projects">
+  <ul class="projects">
     @for (project of _projects; track $index) {
-      <app-project class="project" [project]="project"></app-project>
+      <li class="project">
+        <app-project [project]="project"></app-project>
+      </li>
     }
-  </div>
+  </ul>
 </section>
