@@ -16,7 +16,7 @@ This project serves as my online portfolio, providing an overview of my work, te
 
 ## Links
 
- - [Live Site URL]((https://martinica-andrei.github.io/portfolio/))
+ - [Live Site URL](https://martinica-andrei.github.io/portfolio/)
 
 ## Getting Started
 
