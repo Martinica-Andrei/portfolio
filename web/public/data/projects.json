@@ -1,0 +1,82 @@
+[
+  {
+    "name": "calculator app",
+    "githubUrl": "https://github.com/Martinica-Andrei/calculator-app",
+    "livePageUrl" : "https://martinica-andrei.github.io/calculator-app/",
+    "technologies" : ["html", "typescript", "css"],
+    "difficulty" : 2,
+    "finishDate" : "2026-08-04"
+  },
+  {
+    "name": "expenses chart component",
+    "githubUrl": "https://github.com/Martinica-Andrei/expenses-chart-component",
+    "livePageUrl" : "https://martinica-andrei.github.io/expenses-chart-component/",
+    "technologies" : ["html", "javascript", "css"],
+    "difficulty" : 1.3,
+    "finishDate" : "2026-07-21"
+  },
+  {
+    "name": "typing speed test",
+    "githubUrl": "https://github.com/Martinica-Andrei/typing-speed-test",
+    "livePageUrl" : "https://martinica-andrei.github.io/typing-speed-test/",
+    "technologies" : ["html", "javascript", "css"],
+    "difficulty" : 2.5,
+    "finishDate" : "2026-07-29"
+  },
+  {
+    "name": "",
+    "githubUrl": "",
+    "livePageUrl" : "",
+    "technologies" : [],
+    "difficulty" : 0,
+    "finishDate" : ""
+  },
+  {
+    "name": "",
+    "githubUrl": "",
+    "livePageUrl" : "",
+    "technologies" : [],
+    "difficulty" : 0,
+    "finishDate" : ""
+  },
+  {
+    "name": "",
+    "githubUrl": "",
+    "livePageUrl" : "",
+    "technologies" : [],
+    "difficulty" : 0,
+    "finishDate" : ""
+  },
+  {
+    "name": "",
+    "githubUrl": "",
+    "livePageUrl" : "",
+    "technologies" : [],
+    "difficulty" : 0,
+    "finishDate" : ""
+  },
+  {
+    "name": "",
+    "githubUrl": "",
+    "livePageUrl" : "",
+    "technologies" : [],
+    "difficulty" : 0,
+    "finishDate" : ""
+  },
+  {
+    "name": "",
+    "githubUrl": "",
+    "livePageUrl" : "",
+    "technologies" : [],
+    "difficulty" : 0,
+    "finishDate" : ""
+  },
+  {
+    "name": "",
+    "githubUrl": "",
+    "livePageUrl" : "",
+    "technologies" : [],
+    "difficulty" : 0,
+    "finishDate" : ""
+  },
+]
