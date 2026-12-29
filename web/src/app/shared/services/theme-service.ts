@@ -1,8 +1,8 @@
 import { Service, DOCUMENT, inject, RendererFactory2 } from '@angular/core';
 
 export enum Theme{
-  light = "light",
-  dark = "dark",
+  Light = "light",
+  Dark = "dark",
 }
 
 @Service()
