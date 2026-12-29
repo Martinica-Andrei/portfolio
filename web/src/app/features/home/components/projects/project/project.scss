@@ -18,6 +18,11 @@
 
 .bottom-content{
   padding:16px 8px;
+  height: 150px;
+  display:flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: auto;
 }
 
 .title {
@@ -28,7 +33,6 @@
 .github-link {
   color: var(--md-sys-color-on-secondary-container);
   padding:8px;
-  margin-bottom: 16px;
   margin-top: 8px;
   display: inline-block;
   text-decoration: none;
