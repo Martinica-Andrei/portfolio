@@ -69,9 +69,9 @@ export class Projects {
     const [property, isAscending] = value.split('-');
 
     return {
-      property,
+      property: property as keyof Project,
       isAscending: isAscending === 'asc'
-    }
+    };
   }
 
   private filterProjects(projects: Project[]) {
@@ -85,9 +85,7 @@ export class Projects {
   }
 
   private orderProjects(projects: Project[]) {
-    const parseValue = this.parseOrderByValue(this.orderBy());
-    const property = parseValue.property as (keyof Project);
-    const isAscending = parseValue.isAscending;
+    const {property, isAscending} = this.parseOrderByValue(this.orderBy());
     projects = [...projects];
 
     function compare(a: Date | unknown, b: unknown) {
