@@ -1,10 +1,21 @@
 <section class="container" aria-labelledby="projects-heading">
-  <h2 class="title" id="projects-heading">Projects</h2>
+  <h2 #projectsHeading class="title" id="projects-heading">Projects</h2>
   <ul class="projects">
-    @for (project of _projects; track $index) {
+    @for (project of processedProjects(); track $index) {
       <li class="project">
         <app-project [project]="project"></app-project>
       </li>
     }
   </ul>
+
+  <mat-paginator
+    [showFirstLastButtons]="true"
+    [pageSizeOptions]="[5, 10, 15, 20]"
+    [pageSize]="pageSize()"
+    [length]="projects().length"
+    [pageIndex]="pageIndex()"
+    (page)="onPageChange($event)"
+    class="paginator"
+    aria-label="Select page"
+  ></mat-paginator>
 </section>
