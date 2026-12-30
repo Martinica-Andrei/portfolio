@@ -16,7 +16,7 @@
     <p class="description">{{ project().description }}</p>
 
     <ul class="technologies">
-      @for (technology of project().technologies; track $index) {
+      @for (technology of project().technologies; track technology) {
         <li>{{ technology }}</li>
       }
     </ul>

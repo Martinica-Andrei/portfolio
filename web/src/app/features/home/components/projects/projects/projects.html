@@ -5,7 +5,7 @@
     <mat-form-field>
       <mat-label>Order by</mat-label>
       <mat-select [formField]="orderByForm">
-        @for (value of _orderByValues; track $index) {
+        @for (value of _orderByValues; track value.property) {
           <mat-option [value]="createOrderByValueAscending(value.property)"
             >{{ value.displayName }} ascending</mat-option
           >
