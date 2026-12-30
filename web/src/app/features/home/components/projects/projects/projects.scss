@@ -2,7 +2,7 @@
   background-color: var(--md-sys-color-secondary);
   color: var(--md-sys-color-on-secondary);
   overflow: auto;
-  padding-bottom: 40px;
+  padding: 0 16px 40px;
 }
 
 .title {
@@ -20,5 +20,5 @@
 }
 
 .project {
-  flex: 0 0 220px;
+  flex: 0 0 0;
 }
