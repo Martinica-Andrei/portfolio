@@ -1,4 +1,6 @@
-:host{
+@use '@angular/material' as mat;
+
+:host {
   background-color: var(--md-sys-color-secondary);
   color: var(--md-sys-color-on-secondary);
   overflow: auto;
@@ -29,7 +31,26 @@
   flex: 0 0 0;
 }
 
-.paginator{
+.paginator {
   width: fit-content;
   margin: 16px auto 0;
+  border-radius: 16px;
+  box-shadow: 1px 1px 3px 1px var(--md-sys-color-shadow);
+  padding:4px;
+
+  @include mat.paginator-overrides(
+    (
+      container-background-color: var(--md-sys-color-surface),
+      container-text-color: var(--md-sys-color-on-surface),
+    )
+  );
+
+  @media screen and (min-width: 600px) {
+    @include mat.paginator-overrides(
+      (
+        container-text-size: 1rem,
+        select-trigger-text-size: 1rem,
+      )
+    );
+  }
 }
