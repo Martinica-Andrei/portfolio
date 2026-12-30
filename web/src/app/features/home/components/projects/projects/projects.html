@@ -1,7 +1,22 @@
 <section class="container" aria-labelledby="projects-heading">
   <h2 #projectsHeading class="title" id="projects-heading">Projects</h2>
+
+  <mat-form-field>
+    <mat-label>Order By</mat-label>
+    <mat-select [formField]="orderByForm">
+      @for (value of _orderByValues; track $index) {
+        <mat-option [value]="createOrderByValueAscending(value.property)"
+          >{{ value.displayName }} ascending</mat-option
+        >
+        <mat-option [value]="createOrderByValueDescending(value.property)"
+          >{{ value.displayName }} descending</mat-option
+        >
+      }
+    </mat-select>
+  </mat-form-field>
+
   <ul class="projects">
-    @for (project of processedProjects(); track $index) {
+    @for (project of processedProjects(); track project.githubUrl) {
       <li class="project">
         <app-project [project]="project"></app-project>
       </li>
