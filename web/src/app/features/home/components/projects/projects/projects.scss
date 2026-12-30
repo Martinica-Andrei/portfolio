@@ -1,12 +1,18 @@
-.container {
+:host{
   background-color: var(--md-sys-color-secondary);
   color: var(--md-sys-color-on-secondary);
   overflow: auto;
   padding: 0 16px 40px;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  max-width: 1200px;
 }
 
 .title {
-  font-size: 2.2rem;
+  font-size: clamp(2.2rem, 5vw, 3rem);
   text-align: center;
   font-weight: bold;
   margin: 48px 0;
