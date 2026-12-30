@@ -8,7 +8,7 @@
         <article [aria-labelledby]="categoryId">
           <h3 class="skill-category" [id]="categoryId">{{ skill.category }}</h3>
           <ul class="skill-values">
-            @for (item of skill.values; track $index) {
+            @for (item of skill.values; track item) {
               <li class="skill-value">{{ item }}</li>
             }
           </ul>

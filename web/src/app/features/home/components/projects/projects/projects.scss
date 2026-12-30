@@ -1,8 +1,10 @@
-:host{
+@use '@angular/material' as mat;
+
+:host {
   background-color: var(--md-sys-color-secondary);
   color: var(--md-sys-color-on-secondary);
   overflow: auto;
-  padding: 0 16px 40px;
+  padding: 0 8px 40px;
   display: flex;
   justify-content: center;
 }
@@ -18,6 +20,14 @@
   margin: 48px 0;
 }
 
+.options{
+  display:flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  column-gap: 16px;
+  margin-bottom: 16px;
+}
+
 .projects {
   display: flex;
   flex-wrap: wrap;
@@ -27,4 +37,21 @@
 
 .project {
   flex: 0 0 0;
+}
+
+.paginator {
+  width: fit-content;
+  margin: 32px auto 0;
+  border-radius: 16px;
+  box-shadow: 1px 1px 3px 1px var(--md-sys-color-shadow);
+  padding: 4px;
+
+  @media screen and (min-width: 600px) {
+    @include mat.paginator-overrides(
+      (
+        container-text-size: 1rem,
+        select-trigger-text-size: 1rem,
+      )
+    );
+  }
 }
