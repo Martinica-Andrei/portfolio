@@ -12,6 +12,9 @@
         </svg>
       </a>
     </div>
+
+    <p class="description">{{ project().description }}</p>
+
     <ul class="technologies">
       @for (technology of project().technologies; track $index) {
         <li>{{ technology }}</li>

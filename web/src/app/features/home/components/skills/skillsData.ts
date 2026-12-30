@@ -6,10 +6,6 @@ export const skills : Skill[] = [
     values: ["C#", "JavaScript", "TypeScript", "SQL"]
   },
   {
-    category: "Frontend",
-    values: ["HTML", "CSS", "SCSS", "Angular"]
-  },
-  {
     category: "Backend",
     values: [".NET", "ASP.NET Core", "Entity Framework Core"]
   },
@@ -20,6 +16,10 @@ export const skills : Skill[] = [
   {
     category: "Testing",
     values: ["xUnit"]
+  },
+  {
+    category: "Frontend",
+    values: ["HTML", "CSS", "SCSS", "Angular"]
   },
   {
     category: "DevOps",

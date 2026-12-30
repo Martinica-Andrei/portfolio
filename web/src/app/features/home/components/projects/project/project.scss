@@ -20,7 +20,7 @@
 
 .bottom-content {
   padding: 16px 8px;
-  height: 130px;
+  height: 240px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -43,6 +43,7 @@
   display: inline-block;
   width: 70px;
   height: 16px;
+  box-sizing: content-box;
 }
 
 .technologies {
