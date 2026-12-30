@@ -13,7 +13,7 @@ export class Projects {
   private readonly _titleHeading = viewChild<ElementRef<HTMLElement>>("projectsHeading");
   projects = signal(projects);
   pageIndex = signal<number>(0);
-  pageSize = signal<number>(10);
+  pageSize = signal<number>(5);
   processedProjects = (() => {
     const startIndex = this.pageIndex() * this.pageSize();
     return projects.slice(startIndex, startIndex + this.pageSize());
