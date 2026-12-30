@@ -3,7 +3,7 @@
 
   <div class="options">
     <mat-form-field>
-      <mat-label>Order By</mat-label>
+      <mat-label>Order by</mat-label>
       <mat-select [formField]="orderByForm">
         @for (value of _orderByValues; track $index) {
           <mat-option [value]="createOrderByValueAscending(value.property)"
@@ -17,7 +17,7 @@
     </mat-form-field>
 
     <mat-form-field>
-      <mat-label>Filter By</mat-label>
+      <mat-label>Filter by technology</mat-label>
       <mat-select [formField]="filterByForm" multiple>
         @for (value of _filterByValues; track value) {
           <mat-option [value]="value">{{ value }}</mat-option>
