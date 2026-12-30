@@ -1,10 +1,11 @@
-import { afterRenderEffect, Component, effect, ElementRef, signal, untracked, viewChild } from '@angular/core';
+import { afterRenderEffect, Component, computed, ElementRef, signal, untracked, viewChild } from '@angular/core';
 import { projects } from './projectsData';
 import { ProjectComponent } from '../project/project';
 import { MatPaginatorModule, PageEvent } from '@angular/material/paginator';
 import { MatSelectModule } from '@angular/material/select';
 import { form, FormField } from '@angular/forms/signals';
 import { Project } from '../models/project.model';
+import { ProjectTechnologyType } from '../models/projectTechnologyType';
 
 @Component({
   imports: [
@@ -22,16 +23,19 @@ export class Projects {
     { property: "difficulty", displayName: "difficulty" },
     { property: "finishDate", displayName: "date" }
   ];
+  private readonly _filterByValues = Object.values(ProjectTechnologyType);
 
   projects = signal(projects);
   pageIndex = signal<number>(0);
   pageSize = signal<number>(5);
   orderBy = signal<string>(this.createOrderByValueDescending(this._orderByValues[0].property));
   orderByForm = form(this.orderBy);
-  processedProjects = (() => {
-    const sortedProjects = this.orderProjects(this.projects());
-    return this.paginateProjects(sortedProjects);
-  });
+  filterBy = signal<string[]>([]);
+  filterByForm = form(this.filterBy);
+
+  filteredProjects = computed(() => this.filterProjects(this.projects()));
+  sortedProjects = computed(() => this.orderProjects(this.filteredProjects()));
+  paginatedProjects = computed(() => this.paginateProjects(this.sortedProjects()));
 
   constructor() {
     let firstRender = true;
@@ -68,6 +72,11 @@ export class Projects {
       property,
       isAscending: isAscending === 'asc'
     }
+  }
+
+  private filterProjects(projects: Project[]) {
+    return projects.filter(
+      p => this.filterBy().every(filter => p.technologies.includes(filter as ProjectTechnologyType)));
   }
 
   private paginateProjects(projects: Project[]) {

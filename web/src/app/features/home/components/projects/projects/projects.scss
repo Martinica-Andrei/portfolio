@@ -20,6 +20,13 @@
   margin: 48px 0;
 }
 
+.options{
+  display:flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  column-gap: 16px;
+}
+
 .projects {
   display: flex;
   flex-wrap: wrap;
