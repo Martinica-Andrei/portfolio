@@ -1,12 +1,18 @@
-
-.container {
+:host{
   padding: 32px 16px;
   color: var(--md-sys-color-on-primary);
   background-color: var(--md-sys-color-primary);
+  display:block;
+  display:flex;
+  justify-content: center;
+}
+
+.container {
+  max-width: 800px;
 }
 
 .title {
-  font-size: 1.7rem;
+  font-size: clamp(1.7rem, 7vw, 2.5rem);
   margin-bottom: 32px;
   font-weight: bold;
   text-align: center;
@@ -29,7 +35,7 @@
 }
 
 .skill-category {
-  font-size: 1.35rem;
+  font-size: clamp(1.35rem, 4vw, 1.5rem);
   font-weight: bold;
   margin-bottom: 16px;
 }
@@ -38,7 +44,7 @@
   padding-left: 16px;
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: clamp(12px, 2.5vw, 18px);
   list-style-type: disc;
-  font-size: 1rem;
+  font-size: clamp(1rem, 3vw, 1.2rem);
 }
