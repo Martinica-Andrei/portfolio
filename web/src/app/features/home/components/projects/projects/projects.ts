@@ -6,6 +6,7 @@ import { MatSelectModule } from '@angular/material/select';
 import { form, FormField } from '@angular/forms/signals';
 import { Project } from '../models/project.model';
 import { ProjectTechnologyType } from '../models/projectTechnologyType';
+import { isElementNotVisible } from '../../../../../shared/utils/viewportUtils';
 
 @Component({
   imports: [
@@ -47,7 +48,11 @@ export class Projects {
           return;
         }
 
-        untracked(() => this._titleHeading()?.nativeElement.scrollIntoView());
+        untracked(() => {
+          const heading = this._titleHeading()?.nativeElement;
+          if (heading && isElementNotVisible(heading))
+            heading.scrollIntoView()
+        });
       }
     });
   }
@@ -85,7 +90,7 @@ export class Projects {
   }
 
   private orderProjects(projects: Project[]) {
-    const {property, isAscending} = this.parseOrderByValue(this.orderBy());
+    const { property, isAscending } = this.parseOrderByValue(this.orderBy());
     projects = [...projects];
 
     function compare(a: Date | unknown, b: unknown) {
