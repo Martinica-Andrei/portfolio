@@ -19,7 +19,7 @@ import { isElementNotVisible } from '../../../../../shared/utils/viewportUtils';
   templateUrl: './projects.html',
 })
 export class Projects {
-  private readonly _titleHeading = viewChild<ElementRef<HTMLElement>>("projectsHeading");
+  private readonly _paginatorScrollTo = viewChild<ElementRef<HTMLElement>>("paginatorScrollTo");
   private readonly _orderByValues: ({ property: keyof Project, displayName: string })[] = [
     { property: "difficulty", displayName: "difficulty" },
     { property: "finishDate", displayName: "date" }
@@ -49,9 +49,9 @@ export class Projects {
         }
 
         untracked(() => {
-          const heading = this._titleHeading()?.nativeElement;
-          if (heading && isElementNotVisible(heading))
-            heading.scrollIntoView()
+          const scrollToEl = this._paginatorScrollTo()?.nativeElement;
+          if (scrollToEl && isElementNotVisible(scrollToEl))
+            scrollToEl.scrollIntoView()
         });
       }
     });
